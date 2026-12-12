@@ -3,6 +3,7 @@ package com.stocksense.inventory.dto;
 import jakarta.validation.constraints.*;
 
 import java.math.BigDecimal;
+import java.util.Set;
 
 public record ProductRequest (
 
@@ -20,7 +21,9 @@ public record ProductRequest (
     Integer quantity,
 
     @NotNull(message = "Category is required")
-    Long categoryId
+    Long categoryId,
+
+    Set<Long> supplierIds
 
 ){}
 

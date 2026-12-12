@@ -29,4 +29,9 @@ public interface ProductRepository extends JpaRepository<Product , Long> {
 
     @EntityGraph(attributePaths = "category")
     List<Product> findByCategoryId(Long id);
+
+    boolean existsBySuppliersId(Long supplierId);
+
+    @EntityGraph(attributePaths = "category")
+    List<Product> findBySuppliersId(Long id);
 }
