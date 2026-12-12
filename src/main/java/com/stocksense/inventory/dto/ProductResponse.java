@@ -1,6 +1,9 @@
 package com.stocksense.inventory.dto;
 
+import com.stocksense.inventory.model.Supplier;
+
 import java.math.BigDecimal;
+import java.util.List;
 
 public record ProductResponse (
         Long id ,
@@ -8,5 +11,6 @@ public record ProductResponse (
         BigDecimal price ,
         int quantity ,
         Long categoryId,
-        String categoryName)
+        String categoryName,
+        List<SupplierSummary> suppliers)
 {}
